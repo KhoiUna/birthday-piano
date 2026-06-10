@@ -17,7 +17,7 @@
     "vite": "^3.0.0"
   },
   "dependencies": {
-    "axios": "^0.27.2",
+    "axios": "^0.32.0",
     "form-data": "^4.0.4",
     "imagekit": "^4.1.1",
     "imagekit-javascript": "^1.5.2",
